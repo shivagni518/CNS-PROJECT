@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Signature Verifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Digital Signature Verification (SHA256withRSA)</h1>
+        <h2>Cryptography And Network security</h2>
+        
+        <form id="verify-form">
+            <label for="message">Message:</label>
+            <textarea id="message" rows="4"></textarea>
+
+            <label for="public-key">Sender's Public Key (Base64, X.509 Format):</label>
+            <textarea id="public-key" rows="8"></textarea>
+
+            <label for="signature">Signature (Base64):</label>
+            <textarea id="signature" rows="6"></textarea>
+            <button type="button" id="generate-btn">Generate Signature & Key for Message</button>
+
+            <button type="submit" id="verify-btn">Verify Signature</button>
+            
+        </form>
+
+        <div id="result-container">
+            <h3>Verification Result:</h3>
+            <pre id="result"></pre>
+        </div>
+        
+        
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Signature Verifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>Digital Signature Verification (SHA256withRSA)</h1>
+        
+        <form id="verify-form">
+            <label for="message">Message:</label>
+            <textarea id="message" rows="4">This is the test message.</textarea>
+
+            <label for="public-key">Sender's Public Key (Base64, X.509 Format):</label>
+            <textarea id="public-key" rows="8">MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAy0kKlYLGa/A2ML8PStISAScYDFIJnGRx/+pN3q4t9WYj6Yx/Eb6CygtZR2s91h8bYw4NWr5lyTpKqMSopSMMTq8iz8jAUVLv1gJ16o9b6sB4p+g0LVC3fSTqtlOpS9/2Y8hTCBw6PqA8dYQj3R/gI/o8D3bIE/yILCj9uKyHvoM/uKxwzhlhBYM8RS/3DbiNlUzbISJDN0G2pS9HSP9xfgT8sBYqgWlu/YgOF3NrtSCvL/8M2IxE1Y4wB/EGeiA9jMgxAN8jtOhbyNfVXlFfFOm3WzN6/iPdA8JBGnYI5GVOw7N1/E5oGj3kX6fwhQyVYWchSbs4I64T7s2gGv2QIDAQAB</textarea>
+
+            <label for="signature">Signature (Base64):</label>
+            <textarea id="signature" rows="6"></textarea>
+
+            <button type="submit">Verify Signature</button>
+        </form>
+
+        <div id="result-container">
+            <h3>Verification Result:</h3>
+            <pre id="result"></pre>
+        </div>
+        
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
