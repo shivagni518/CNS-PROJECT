@@ -8,6 +8,10 @@ body {
     padding: 20px;
     min-height: 100vh;
 }
+main h1,
+main h2 {
+    text-align: center;
+}
 
 main {
     background-color: #ffffff;
@@ -16,6 +20,7 @@ main {
     padding: 24px 32px;
     width: 100%;
     max-width: 700px;
+    text-align: center;
 }
 
 h1 {
@@ -24,6 +29,7 @@ h1 {
     border-bottom: 2px solid #eee;
     padding-bottom: 10px;
     margin-top: 0;
+    text-align: center;
 }
 
 form {
